@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your International School | Inspiring Excellence</title>
+  <meta name="description" content="A modern international school committed to academic excellence, innovation, and character development." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              800: '#163554',
+              900: '#0f2942',
+              950: '#091a2b'
+            },
+            gold: {
+              500: '#d97706',
+              600: '#b45309'
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-navy-950 text-slate-300 text-xs py-2 hidden md:block">
+    <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+      <div class="flex items-center gap-6">
+        <span>+966 11 000 0000</span>
+        <span>admissions@yourschool.edu.sa</span>
+        <span>Riyadh, Saudi Arabia</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="#admissions" class="hover:text-white transition">Admissions 2026–2027</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-lg bg-navy-900 text-white font-bold flex items-center justify-center text-lg">
+          YS
+        </div>
+        <div>
+          <p class="font-bold text-navy-900 leading-tight">Your International School</p>
+          <p class="text-xs text-slate-500">Inspiring Excellence. Building Futures.</p>
+        </div>
+      </a>
+
+      <!-- Desktop Menu -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-700">
+        <a href="#about" class="hover:text-navy-900 transition">About Us</a>
+        <a href="#academics" class="hover:text-navy-900 transition">Academics</a>
+        <a href="#student-life" class="hover:text-navy-900 transition">Student Life</a>
+        <a href="#news" class="hover:text-navy-900 transition">News</a>
+        <a href="#contact" class="hover:text-navy-900 transition">Contact</a>
+        <a href="#admissions" class="bg-gold-500 hover:bg-gold-600 text-white px-5 py-2.5 rounded-lg font-semibold transition">
+          Apply / Book a Tour
+        </a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button id="menuBtn" class="lg:hidden p-2 rounded-lg border border-slate-200 text-slate-700" aria-label="Toggle menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-slate-200 px-6 py-4 space-y-3 text-sm font-medium">
+      <a href="#about" class="block py-1 text-slate-700">About Us</a>
+      <a href="#academics" class="block py-1 text-slate-700">Academics</a>
+      <a href="#student-life" class="block py-1 text-slate-700">Student Life</a>
+      <a href="#news" class="block py-1 text-slate-700">News</a>
+      <a href="#contact" class="block py-1 text-slate-700">Contact</a>
+      <a href="#admissions" class="block text-center bg-gold-500 text-white py-2.5 rounded-lg font-semibold">Apply / Book a Tour</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative bg-navy-900 text-white overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-r from-navy-950/95 via-navy-900/85 to-navy-800/70"></div>
+    <div class="relative max-w-7xl mx-auto px-6 py-24 lg:py-32">
+      <div class="max-w-2xl">
+        <span class="inline-block bg-white/10 text-amber-300 text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full mb-5">
+          Admissions Open for 2026–2027
+        </span>
+        <h1 class="text-4xl lg:text-6xl font-bold leading-tight mb-6">
+          A Caring and Ambitious School Community
+        </h1>
+        <p class="text-lg text-slate-200 mb-8 leading-relaxed">
+          Developing confident, curious learners through high-quality international teaching, STEM innovation, and personalized university pathways.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="#admissions" class="bg-gold-500 hover:bg-gold-600 text-white px-7 py-3.5 rounded-lg font-semibold transition">
+            Book a Campus Tour
+          </a>
+          <a href="#academics" class="bg-white/10 hover:bg-white/20 border border-white/25 text-white px-7 py-3.5 rounded-lg font-semibold transition">
+            Explore Academics
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Stats Bar -->
+  <section class="bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-6 py-10 grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+      <div>
+        <p class="text-3xl lg:text-4xl font-bold text-navy-900">1,250+</p>
+        <p class="text-sm text-slate-500 mt-1">Students Enrolled</p>
+      </div>
+      <div>
+        <p class="text-3xl lg:text-4xl font-bold text-navy-900">45+</p>
+        <p class="text-sm text-slate-500 mt-1">Nationalities</p>
+      </div>
+      <div>
+        <p class="text-3xl lg:text-4xl font-bold text-navy-900">98%</p>
+        <p class="text-sm text-slate-500 mt-1">Parent Satisfaction</p>
+      </div>
+      <div>
+        <p class="text-3xl lg:text-4xl font-bold text-navy-900">100%</p>
+        <p class="text-sm text-slate-500 mt-1">Graduation Support</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us -->
+  <section id="about" class="py-20 max-w-7xl mx-auto px-6">
+    <div class="grid lg:grid-cols-2 gap-12 items-center">
+      <div>
+        <p class="text-gold-600 font-semibold text-sm uppercase tracking-wider mb-2">About Our School</p>
+        <h2 class="text-3xl lg:text-4xl font-bold text-navy-900 mb-5">A World-Class Education for Future Leaders</h2>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          We are a modern international school committed to academic rigor, character development, and student well-being. Our campus blends structured core instruction with hands-on robotics, coding, arts, and global citizenship.
+        </p>
+        <p class="text-slate-600 leading-relaxed mb-6">
+          From Early Years through High School, every student is guided by experienced international educators in a safe, inclusive environment.
+        </p>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div class="bg-white p-4 rounded-xl border border-slate-200">
+            <h3 class="font-bold text-navy-900 mb-1">Accredited Standards</h3>
+            <p class="text-sm text-slate-600">Aligned with international benchmarks and Ministry of Education requirements.</p>
+          </div>
+          <div class="bg-white p-4 rounded-xl border border-slate-200">
+            <h3 class="font-bold text-navy-900 mb-1">Student-Centered</h3>
+            <p class="text-sm text-slate-600">Small class sizes and ongoing formative assessment to support every learner.</p>
+          </div>
+        </div>
+      </div>
+      <div class="bg-navy-900/5 border border-slate-200 rounded-2xl p-8 lg:p-10">
+        <p class="text-xs font-semibold uppercase tracking-wider text-gold-600 mb-3">Principal's Welcome</p>
+        <blockquote class="text-lg text-navy-900 font-medium leading-relaxed mb-6">
+          "Our goal is simple: to know every child by name, challenge their curiosity every day, and equip them with the skills and values to thrive anywhere in the world."
+        </blockquote>
+        <p class="font-bold text-navy-900">School Leadership Team</p>
+        <p class="text-sm text-slate-500">Your International School</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Academic Pathways -->
+  <section id="academics" class="py-20 bg-white border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="max-w-2xl mb-12">
+        <p class="text-gold-600 font-semibold text-sm uppercase tracking-wider mb-2">Academic Journey</p>
+        <h2 class="text-3xl lg:text-4xl font-bold text-navy-900">Learning Pathways for Every Stage</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-navy-900 transition">
+          <span class="text-3xl font-bold text-gold-500">01</span>
+          <h3 class="text-xl font-bold text-navy-900 mt-3 mb-2">Early Years</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Play-based inquiry, phonics, numeracy, and social confidence in a warm, nurturing setting.
+          </p>
+        </div>
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-navy-900 transition">
+          <span class="text-3xl font-bold text-gold-500">02</span>
+          <h3 class="text-xl font-bold text-navy-900 mt-3 mb-2">Primary School</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Strong foundations in literacy, mathematics, science, digital skills, and collaborative projects.
+          </p>
+        </div>
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-navy-900 transition">
+          <span class="text-3xl font-bold text-gold-500">03</span>
+          <h3 class="text-xl font-bold text-navy-900 mt-3 mb-2">Middle School</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Building independence, critical thinking, STEM lab work, and leadership habits.
+          </p>
+        </div>
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-navy-900 transition">
+          <span class="text-3xl font-bold text-gold-500">04</span>
+          <h3 class="text-xl font-bold text-navy-900 mt-3 mb-2">High School</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Advanced coursework, career counseling, and dedicated university admissions preparation.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Student Life -->
+  <section id="student-life" class="py-20 max-w-7xl mx-auto px-6">
+    <div class="max-w-2xl mb-12">
+      <p class="text-gold-600 font-semibold text-sm uppercase tracking-wider mb-2">Beyond the Classroom</p>
+      <h2 class="text-3xl lg:text-4xl font-bold text-navy-900">A Vibrant Student Experience</h2>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="bg-white p-6 rounded-xl border border-slate-200">
+        <h3 class="font-bold text-navy-900 mb-2">Sports & Athletics</h3>
+        <p class="text-sm text-slate-600">Inter-school tournaments, football, basketball, swimming, and fitness programs.</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl border border-slate-200">
+        <h3 class="font-bold text-navy-900 mb-2">Creative Arts</h3>
+        <p class="text-sm text-slate-600">Visual arts, drama, exhibitions, and annual campus performances.</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl border border-slate-200">
+        <h3 class="font-bold text-navy-900 mb-2">Leadership & MUN</h3>
+        <p class="text-sm text-slate-600">Student Council, Model United Nations, debate, and community service.</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl border border-slate-200">
+        <h3 class="font-bold text-navy-900 mb-2">STEM & Innovation</h3>
+        <p class="text-sm text-slate-600">Robotics, coding clubs, science fairs, and hands-on engineering challenges.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest News (Loaded from Google Sheets via Apps Script) -->
+  <section id="news" class="py-20 bg-white border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="flex flex-wrap justify-between items-end gap-4 mb-12">
+        <div>
+          <p class="text-gold-600 font-semibold text-sm uppercase tracking-wider mb-2">Latest News</p>
+          <h2 class="text-3xl lg:text-4xl font-bold text-navy-900">Stories from Our Campus</h2>
+        </div>
+      </div>
+
+      <div id="news-grid" class="grid md:grid-cols-3 gap-8">
+        <!-- Populated automatically by js/app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Admissions & Inquiry Form -->
+  <section id="admissions" class="py-20 max-w-7xl mx-auto px-6">
+    <div class="grid lg:grid-cols-12 gap-12 items-start">
+      <!-- Left: Admissions Process -->
+      <div class="lg:col-span-5">
+        <p class="text-gold-600 font-semibold text-sm uppercase tracking-wider mb-2">Admissions</p>
+        <h2 class="text-3xl lg:text-4xl font-bold text-navy-900 mb-5">Start Your Child's Journey</h2>
+        <p class="text-slate-600 mb-8">
+          Submit an inquiry or request a campus tour using the form. Our admissions team responds to all inquiries within 1–2 business days.
+        </p>
+
+        <ol class="space-y-5">
+          <li class="flex gap-4">
+            <span class="w-8 h-8 rounded-full bg-navy-900 text-white text-sm font-bold flex items-center justify-center shrink-0">1</span>
+            <div>
+              <h3 class="font-bold text-navy-900">Submit Inquiry</h3>
+              <p class="text-sm text-slate-600">Send your details and receive an instant confirmation email.</p>
+            </div>
+          </li>
+          <li class="flex gap-4">
+            <span class="w-8 h-8 rounded-full bg-navy-900 text-white text-sm font-bold flex items-center justify-center shrink-0">2</span>
+            <div>
+              <h3 class="font-bold text-navy-900">Campus Tour</h3>
+              <p class="text-sm text-slate-600">Visit our classrooms, labs, and meet our admissions staff.</p>
+            </div>
+          </li>
+          <li class="flex gap-4">
+            <span class="w-8 h-8 rounded-full bg-navy-900 text-white text-sm font-bold flex items-center justify-center shrink-0">3</span>
+            <div>
+              <h3 class="font-bold text-navy-900">Assessment & Placement</h3>
+              <p class="text-sm text-slate-600">Age-appropriate readiness check and grade placement review.</p>
+            </div>
+          </li>
+          <li class="flex gap-4">
+            <span class="w-8 h-8 rounded-full bg-navy-900 text-white text-sm font-bold flex items-center justify-center shrink-0">4</span>
+            <div>
+              <h3 class="font-bold text-navy-900">Enrollment Confirmation</h3>
+              <p class="text-sm text-slate-600">Complete registration documents and welcome aboard.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <!-- Right: Inquiry Form wired to Google Apps Script -->
+      <div class="lg:col-span-7 bg-white p-8 lg:p-10 rounded-2xl border border-slate-200 shadow-sm">
+        <h3 class="text-2xl font-bold text-navy-900 mb-6">Admissions & General Inquiry</h3>
+
+        <form id="inquiryForm" class="space-y-5">
+          <!-- Honeypot field for spam bots (keep hidden) -->
+          <input type="text" name="website" tabindex="-1" autocomplete="off" class="hidden" />
+
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label class="block text-sm font-medium text-slate-700 mb-1">Inquiry Type *</label>
+              <select name="inquiryType" required class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-navy-900">
+                <option value="Book a Campus Tour">Book a Campus Tour</option>
+                <option value="Admissions Inquiry">Admissions Inquiry</option>
+                <option value="Tuition & Fees">Tuition & Fees</option>
+                <option value="General Question">General Question</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-slate-700 mb-1">Target Grade Level</label>
+              <select name="grade" class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-navy-900">
+                <option value="Early Years (KG)">Early Years (KG)</option>
+                <option value="Primary (Grades 1–5)">Primary (Grades 1–5)</option>
+                <option value="Middle School (Grades 6–8)">Middle School (Grades 6–8)</option>
+                <option value="High School (Grades 9–12)">High School (Grades 9–12)</option>
+                <option value="Not Applicable">Not Applicable</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label class="block text-sm font-medium text-slate-700 mb-1">Parent / Full Name *</label>
+              <input type="text" name="name" required placeholder="e.g. Sarah Ahmed" class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-navy-900" />
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-slate-700 mb-1">Phone Number *</label>
+              <input type="tel" name="phone" required placeholder="+966 5X XXX XXXX" class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-navy-900" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-1">Email Address *</label>
+            <input type="email" name="email" required placeholder="parent@example.com" class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-navy-900" />
+          </div>
+
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-1">Message / Preferred Tour Date *</label>
+            <textarea name="message" rows="4" required placeholder="Tell us about your child or your preferred date to visit..." class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-navy-900"></textarea>
+          </div>
+
+          <button type="submit" class="w-full bg-navy-900 hover:bg-navy-800 text-white font-semibold py-3 rounded-lg transition">
+            Submit Inquiry
+          </button>
+
+          <p class="form-status text-sm"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer & Contact -->
+  <footer id="contact" class="bg-navy-950 text-slate-300 pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-10 pb-12 border-b border-white/10">
+      <div>
+        <h3 class="text-white font-bold text-lg mb-3">Your International School</h3>
+        <p class="text-sm text-slate-400 leading-relaxed">
+          Inspiring Excellence. Building Futures. Empowering every student to thrive academically, socially, and personally.
+        </p>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-3">Contact Details</h4>
+        <ul class="space-y-2 text-sm text-slate-400">
+          <li>Phone: +966 11 000 0000</li>
+          <li>Email: admissions@yourschool.edu.sa</li>
+          <li>Location: Riyadh, Saudi Arabia</li>
+          <li>Office Hours: Sun–Thu, 7:30 AM – 3:00 PM</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-3">Campus Location</h4>
+        <!-- Replace src with your school's actual Google Maps embed link -->
+        <div class="rounded-xl overflow-hidden border border-white/10 h-40 bg-navy-900 flex items-center justify-center text-xs text-slate-400">
+          <iframe
+            title="School Campus Map"
+            src="https://www.google.com/maps?q=Riyadh+Saudi+Arabia&output=embed"
+            class="w-full h-full border-0"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-6 pt-6 flex flex-wrap justify-between items-center text-xs text-slate-500">
+      <p>&copy; 2026 Your International School. All rights reserved.</p>
+      <p>Inspiring Excellence. Building Futures.</p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
