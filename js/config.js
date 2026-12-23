@@ -1,6 +1,6 @@
 const CONFIG = {
   // Replace with your deployed Google Apps Script Web App URL
-  API_URL: "https://script.google.com/macros/s/YOUR_DEPLOYMENT_ID/exec",
+  API_URL: "https://script.google.com/macros/s/AKfycbwXAwa5lX-jBlOkjhP_ObZUUk5AT9BjlpEvcWfjoov_-HQuYZIijNFzaRztr7tFEkS-/exec",
 
   // Shown automatically if the Google Sheet News tab is empty or API_URL is not set yet
   FALLBACK_NEWS: [
