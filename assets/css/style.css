@@ -1,0 +1,12 @@
+/* Custom overrides & subtle polish */
+html {
+  scroll-padding-top: 5.5rem; /* Prevents sticky header from covering section titles */
+}
+
+article img {
+  transition: transform 0.3s ease;
+}
+
+article:hover img {
+  transform: scale(1.03);
+}
